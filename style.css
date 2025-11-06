@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f0f0f0;
+    color: #000000;
+    font-family: "Inter", sans-serif;
+}
+
+.cardSection{
+    background-color: #f0f0f0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardContentWrapper{
+    width: 480px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 2.5rem;
+    border: 1px solid #00000026;
+    filter: drop-shadow(0 4px 40px rgba(0, 0, 0, 0.265));
+}
+
+.cardContentWrapper .header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 3rem;
+}
+
+.cardContentWrapper .header img{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 0.875rem;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.379));
+}
+
+.cardContentWrapper .company{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.cardContentWrapper .company .companyName{
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #1a1a1a;
+    letter-spacing: -0.03rem;
+}
+
+.cardContentWrapper .company .jobPostDate{
+    font-size: 0.75rem;
+    font-family: 400;
+    line-height: 1.5;
+    color: #b4b4b4;
+}
+
+.cardContentWrapper .role h2{
+    font-size: 1.75rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #1a1a1a;
+    letter-spacing: -0.03rem;
+}
+
+.cardContentWrapper .jobType{
+    display: flex;
+    flex-direction: row;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+    margin-bottom: 5rem;
+}
+
+.cardContentWrapper .jobType p{
+    background-color: #0000001c;
+    line-height: 1.5;
+    font-size: 0.75rem;
+    border-radius: 0.35rem;
+    padding:2px 8px;
+    letter-spacing: -0.03rem;
+    color: #7d7d7d;
+}
+
+.cardContentWrapper .withUnderline{
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+.cardContentWrapper .salary{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardContentWrapper .salarySpan{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.cardContentWrapper .salary .salarySpan .amount{
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #1a1a1a;
+    letter-spacing: -0.03rem;
+}
+
+.cardContentWrapper .salary .salarySpan .duration{
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #b4b4b4;
+    letter-spacing: -0.03rem;
+}
+
+.cardContentWrapper .salary h4{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #1a1a1a;
+    letter-spacing: -0.03rem;
+}
+
+.cardContentWrapper .withUnderline .underline{
+    background-color: #f0f0f0;
+    width: 100%;
+    height: 2px;
+    border-radius: 8px;
+    margin-top: 1rem;
+}
+
+.cardContentWrapper .actionBTN{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardContentWrapper .actionBTN a{
+    text-decoration: none;
+    text-align: center;
+    background: linear-gradient(180deg,#928af2,#aca8f2,#9e99fc,#8b85f9,#847cfb, #7c73f3,#7c73f3,#7c73f3, #7c73f3,#7369ff,#6f65fb, #675cff, #6257ff, #6257ff,#6257ff);
+    color: #f0f0f0cf;
+    width: 100%;
+    padding: 18px;
+    border-radius: 1.5rem;
+    font-size: 1.25rem;
+    font-weight: 300;
+    border: 4px solid #948eeab1;
+    filter: drop-shadow(2px 2px 16px #00000050);
+    transition: filter 0.5s ease-in-out;
+}
+
+.cardContentWrapper .actionBTN a:hover{
+    filter: drop-shadow(2px 2px 16px #00000078);
+}
